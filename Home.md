@@ -8,3 +8,5 @@
 
 [losingkeys](https://exercism.io/tracks/elm/exercises/raindrops/solutions/93f53ea1e2684ef39db81b13fe6d725c) solved it with nested `if` expressions
 
+[JohnKacz](https://exercism.io/tracks/elm/exercises/raindrops/solutions/9c74ced7cb7f4898981cdc58ba0ff805) showed how it can be done with `Dict.foldl` and an anonymous function
+
